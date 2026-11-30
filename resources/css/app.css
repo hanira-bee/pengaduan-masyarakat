@@ -4,6 +4,13 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
+    /* default font */
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+    /* font untuk logo (span) */
+    --font-oswald: 'Oswald', 'Poppins', sans-serif;
+    /* font-untuk title (h1) */
+    --font-playfair: 'Playfair Display', serif;
+    /* font untuk teks (p) */
+    --font-poppins: 'Poppins', sans-serif;
 }

@@ -11,8 +11,8 @@ class HomeController extends Controller
         return view('index');
     }
 
-    public function showlogin()
+    public function admin()
     {
-        return view('login');
+        return view('admin');
     }
 }

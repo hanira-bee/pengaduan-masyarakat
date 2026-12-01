@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\LoginController;
 use Illuminate\Support\Facades\Route;
 
 // Route::get('/', function () {
@@ -8,4 +9,11 @@ use Illuminate\Support\Facades\Route;
 // });
 
 Route::get('/', [HomeController::class, 'index'])->name('index');
-Route::get('/login', [HomeController::class, 'showlogin'])->name('login');
+
+Route::get('login', function() {
+    return view('login');
+})->name('login');
+
+Route::post('login', LoginController::class)->name('login.attempt');
+
+Route::view('admin', 'admin')->name('admin');
